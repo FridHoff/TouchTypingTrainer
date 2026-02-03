@@ -6,5 +6,13 @@ namespace TouchTypingTrainer
         {
             InitializeComponent();
         }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            this.WriteMode.Visible = false;
+            this.ClickMode.Visible = false;
+            this.Options.Visible = false;
+            this.Exit.Visible = false;
+        }
     }
 }
